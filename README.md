@@ -23,6 +23,10 @@ Then visit <http://localhost:8000>.
 
 The app uses sample purchases on first launch. Add a real expense to start a private local dataset. Use the browser's site-data controls to remove locally stored records. Receipt images are limited to 3 MB each.
 
+## Public site
+
+GitHub Pages deploys the `main` branch automatically after the Pages workflow is enabled for the repository. The site URL is <https://nami3x9.github.io/open-receipts/>.
+
 ## Privacy and tax note
 
 Expenses and images stay in the current browser profile and are not synced or backed up. Clearing browser storage removes them, so export a CSV backup as needed. The tax report is a record-keeping aid, not tax advice; confirm deductions with a qualified professional.
